@@ -2,7 +2,7 @@
 
 Temporary tasks
 ---------------------------------
-+ [ ] Dictionary(a) - Dictionary(b)
++ [x] Dictionary(a) - Dictionary(b)
 
 
 優先順位　高
