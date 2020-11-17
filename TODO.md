@@ -11,7 +11,7 @@
 + [ ] ヤとャを同じ文字として扱うなどの設定
 + [ ] テストの充実
   - 部分的に作成済み。
-+ [ ] パズル生成時間の指定をPuzzle.solve()に追加
++ [x] パズル生成時間の指定をPuzzle.solve()に追加
 + [ ] 辞書の自動生成(Wikipedia2vec等の利用を検討)
 + [x] cross_rate
 + [ ] Maskのjson化
@@ -20,14 +20,14 @@
 + [x] used_pla_idxの切り離し
 + [x] import_dictの複数回呼び出し
 + [ ] pickleに頼らない完全再構築
-+ [ ] API登録用jsonからの再構築
++ [x] API登録用jsonからの再構築
 + [ ] マルチプロセッシングによる並列処理
 + [ ] Puzzle.lock
 + [ ] 離島add
-+ [ ] show_log, plt.close
++ [x] show_log, plt.close
 + [x] Placeable計算高速化
 + [ ] save_imageのfontsize
-+ [ ] 改悪関数
++ [x] 改悪関数
 + [ ] 単語樹形図
 + [x] moveのFancy対応
 
@@ -47,7 +47,7 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
   - Line botの活用(泉本担当)
 + [ ] パズル生成Webサイトの作成
 + [x] debugオプションの追加
-+ [ ] パズル画像の単語リストAxesのレイアウト調整
++ [x] パズル画像の単語リストAxesのレイアウト調整
 + [ ] パズル生成時間に対するパズルの盤面サイズ・辞書サイズ・エポック数の感度実験 -> 関数化
 + [ ] 反復局所探索法の実装
   - Puzzle.move()の実装
