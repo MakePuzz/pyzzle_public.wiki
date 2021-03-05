@@ -3,6 +3,7 @@
 Temporary tasks
 ---------------------------------
 + [x] Dictionary(a) - Dictionary(b)
++ [ ] debug オプション周りの整備
 
 
 優先順位　高
